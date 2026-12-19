@@ -66,8 +66,8 @@ Keep in mind that AM (in auto mode) will report set results automatically which 
 
 What if automation is not possible or desired, or you need to go off-script and do something that can't be expressed with a start.gg set?
 
-- "Simple Text Override" mode: shows an editable text field in the dashboard that's shown in the overlay instead of the automatic data
-- "Custom Players" mode: a classic Melee scoreboard mode where all structural data that's usually automatically populated can be entered by hand, like player names, scores, and characters
+- "Simple Text Override" mode: shows an editable text field in the dashboard that's shown in the overlay instead of the automatic data and disables automatic set reporting (but keeps recording replays if Slippi is connected)
+- "Custom Players" mode: a classic Melee scoreboard mode where all structural data that's usually automatically populated can be entered by hand, like player names, scores, and characters and disables automatic set reporting (but keeps recording replays if Slippi is connected)
 
 These additional modes are useful for exhibition matches, unsupported formats like crew battles, or when external systems like Slippi or start.gg are unavailable.
 

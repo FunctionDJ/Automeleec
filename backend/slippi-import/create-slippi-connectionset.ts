@@ -113,11 +113,6 @@ export const createSlippiConnectionSet = (stationNumber: number) => {
 			scheduleReconnect();
 		}
 
-		// TODO the status switches to "reconnect-wait" for a fraction of a second very often,
-		// at least outside a match.
-		// we should ignore such status changes unless they persist for more than 2 seconds.
-		// this will prevent the UI from showing "reconnect-wait" status and then quickly switching to "connected" status repeatedly, which always sends a full state update to the frontends.
-
 		logger.info(
 			`[${conn.getSettings().ipAddress}:${conn.getSettings().port}] New connection status: ${newStationSlippiStatus}`,
 		);
