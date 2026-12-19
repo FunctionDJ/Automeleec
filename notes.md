@@ -55,6 +55,9 @@ https://github.com/joaorb64/TournamentStreamHelper
   - manage slippi connections like IP and port
   - either startgg or this app needs to "own" the stations and synchronize with the other system (maybe, might actually not be needed)
 
+- on startgg errors, check for deleted tournament and/or stream queue and show in dashboard accordingly
+  - also maybe scan for deleted stations, empty queues (regardless of just ran dry or emptied by accident etc)
+
 - maybe slippi connection can be made automatic with some sort of discovery? ideally it would be as easy as "connect a wii, the system automatically detects it and starts recording replays locally, but you _can_ override/disable it if needed, but no need to type the IP yourself and hit connect, so it will also always try to recover/self-heal even with a different wii etc"
 
 ## concerns
