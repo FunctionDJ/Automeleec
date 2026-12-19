@@ -46,6 +46,8 @@ https://github.com/Readek/Melee-Stream-Tool
 
 - das system soll in der lage sein, es zu verkraften, wenn ein set per self-service erst nach dem start eines matches gestartet wurde, also dass per slippi trotzdem immer die aktuellen characters und die stage gespeichert werden, falls erst danach ein match gestartet und dann character/stage für mindestens das overlay, aber im optimalfall für startgg vorhanden sind
 
+https://github.com/joaorb64/TournamentStreamHelper
+
 ## future
 
 - support station management via /dashboard

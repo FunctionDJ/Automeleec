@@ -24,12 +24,14 @@
 		"noUncheckedSideEffectImports": true,
 		"noUncheckedIndexedAccess": true,
 
-		"allowSyntheticDefaultImports": true
+		"allowSyntheticDefaultImports": true,
+		"allowJs": true
 	},
 	"include": [
 		"vite.config.ts",
 		"backend/**/*.ts",
 		"shared/**/*.ts",
-		"backend/test.js"
+		"backend/test.js",
+		"backend/scripts/test-relay.cjs"
 	]
 }

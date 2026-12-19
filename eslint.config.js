@@ -79,4 +79,21 @@ export default defineConfig([
 			"unicorn/filename-case": ["error", { case: "pascalCase" }],
 		},
 	},
+	// allow console in scripts
+	{
+		files: ["backend/scripts/**/*.{ts,js}"],
+		rules: {
+			"no-console": "off",
+			"no-undef": "off",
+		},
+	},
+	// JS scripts are used for direct Node troubleshooting, so skip TS-only unsafe checks.
+	{
+		files: ["backend/scripts/**/*.js"],
+		rules: {
+			"@typescript-eslint/no-unsafe-assignment": "off",
+			"@typescript-eslint/no-unsafe-call": "off",
+			"@typescript-eslint/no-unsafe-member-access": "off",
+		},
+	},
 ]);

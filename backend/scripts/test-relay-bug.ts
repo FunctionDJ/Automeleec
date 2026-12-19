@@ -1,11 +1,10 @@
-/* eslint-disable no-console */
 const {
 	Command,
 	ConnectionEvent,
 	ConsoleConnection,
 	SlpStream,
 	SlpStreamEvent,
-} = await import("@slippi/slippi-js/node");
+} = await import("@slippi/slippi-js/node"); // imported like this because of linked tsx issue
 
 const conn = new ConsoleConnection({ autoReconnect: true });
 const stream = new SlpStream();

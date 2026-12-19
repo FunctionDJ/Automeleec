@@ -56,7 +56,7 @@ export const dashboardRouter = router({
 		const response = await fetchStartGG(
 			`
 				query StreamQueues {
-					streamQueue(tournamentId: ${globalState.startggTournamentId}, includePlayerStreams: false) {
+					streamQueue(tournamentId: ${globalState.startggTournamentId}, includePlayerStreams: true) {
 						id
 						stream {
 							enabled

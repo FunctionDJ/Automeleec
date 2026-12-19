@@ -32,16 +32,19 @@ export function DashboardSettingsControl({
 	);
 
 	const setTournamentMutation = useMutation(
-		trpc.dashboard.setStartggTournamentIdViaSlug.mutationOptions(),
-	);
-	const setStreamQueueMutation = useMutation(
-		trpc.dashboard.setStartggStreamQueueIdToTrack.mutationOptions(),
+		trpc.dashboard.setStartggTournamentIdViaSlug.mutationOptions({
+			onSuccess: () => streamQueuesQuery.refetch(),
+		}),
 	);
 
 	const streamQueuesQuery = useQuery({
 		...trpc.dashboard.getStreamQueues.queryOptions(),
 		enabled: settingsOpen && state.startggTournamentId !== null,
 	});
+
+	const setStreamQueueMutation = useMutation(
+		trpc.dashboard.setStartggStreamQueueIdToTrack.mutationOptions(),
+	);
 
 	return (
 		<>
